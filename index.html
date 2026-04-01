@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>La Arandina Auténtica Cantina</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=Inter:wght@100;300;400;600&display=swap" rel="stylesheet">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Monsieur+La+Doulaise&display=swap');
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div id="top-bar"></div>
+
+    <div id="cursor"></div>
+    <div class="film-grain"></div>
+
+    <nav class="nav-arandina">
+   <div class="brand">
+    <img src="images/arandina.png" alt="La Arandina" class="logo-img" >
+   </div>
+<div class="social-top">
+  <a href="https://www.instagram.com/laarandina.mx/?hl=es" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://www.facebook.com/laarandina.mx?locale=es_LA" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.tiktok.com/@laarandina.mx" target="_blank">
+    <i class="fab fa-tiktok"></i>
+  </a>
+</div>
+<header class="header">
+<nav class="nav-cantina-elite">
+    <div class="marco-estilizado">
+       <ul class="lista-elite">
+    <li><a href="#heroVideo">Inicio</a></li>
+    <li><a href="#alma">La Cantina</a></li>
+    <li><a href="#bebidas">Tragos</a></li>
+    <li><a href="#carta-digital">Menú</a></li>
+    <li><a href="#sedes">Ubicación</a></li>
+  <li><a href="#reservas">Reserva</a></li> 
+ <li><a href="#redes">Redes</a></li> 
+        </ul>
+    </div>
+</nav>
+
+</header>
+       
+    </nav>
+
+    <main>
+        <section class="section hero-full">
+            <div class="video-background">
+                <video autoplay muted loop playsinline id="heroVideo">
+                    <source src="images/entrada.mp4" type="video/mp4">
+                </video>
+            </div>
+          <div class="hero-content reveal">
+    <h1 style="font-family: 'JaneAust', cursive; font-size: 60px; color: #ebd5b3;">
+        Historias que se cuentan a tragos
+    </h1>
+<div class="scroll-down">
+  ↓
+</div>
+</div>
+        </section>
+
+        <section id="alma" class="section narrative-section">
+            <div class="narrative-container">
+                <span class="tag">LOS ALTOS DE JALISCO</span>
+                <h2 class="reveal">Una cantina contemporánea con <span>alma tradicional.</span></h2>
+                <div class="text-columns reveal">
+                    <p>Somos la esencia de lo que significa compartir y celebrar en comunidad. Un punto de encuentro donde se entretejen historias, se desahogan penas, se cantan alegrías y se construyen amistades alrededor de una copa. Aquí no solo se sirven tragos, se comparten historias.
+Hacemos homenaje a nuestras raíces con nuestra cantina tradicional, pero con carácter propio. <br>  
+Un espacio diseñado con sus colores, texturas, luces y música al mero estilo clásico; pensado para que viva la experiencia como auténtico alteño.</p>
+
+                    <p>Cada detalle, desde los platillos hasta los tragos, conecta con la memoria de lo que es ser mexicano: fuerte, alegre, hospitalario y profundamente arraigado a su tierra. Evocamos con la atmósfera a tiempos pasados y el tiempo se detiene para reconectar con lo esencial: el gozo de vivir con intensidad, la calidez de lo familiar y la magia de brindar con quienes hacen que todo valga la pena.
+Aquí los protagonistas son ustedes, donde las “historias se toman a tragos”. <strong>¡Les damos la bienvenida a nuestra auténtica cantina!</strong>  <br> 
+ Los esperamos con la hospitalidad que se merecen en Arandas y ahora en Tepa. Tome asiento y permítanos sorprenderle.</p>
+                </div>
+            </div>
+        </section>
+
+<section class="section parallax-interaction">
+    <div class="parallax-wrapper"> 
+        <img src="images/elemento-izq.png" id="img-izq" class="p-img" alt="Decoración Izquierda">
+        <div class="parallax-center-text">
+        </div>
+        <img src="images/elemento-der.png" id="img-der" class="p-img" alt="Decoración Derecha">
+    </div>
+</section>
+
+        <section id="bebidas" class="section drink-carousel">
+
+<div class="titulo-seccion-contenedor">
+        <h2 class="titulo-reservas"></h2>
+        <p class="subtitulo-seccion"></p>
+</div>
+            <div class="slider-viewport" id="slider-area">
+                <div class="slider-track" id="slider-track">
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago1.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago2.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago3.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago4.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago5.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago6.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago7.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago8.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago9.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago10.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago11.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago12.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago13.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                    <div class="drink-card active">
+                        <img src="images/tragos/trago14.png" draggable="false">
+                        <div class="card-info"><h3></h3><p></p></div>
+                    </div>
+                </div>
+            </div>
+
+<div class="carousel-arrows">
+<div class="slider-track" id="slider-track">
+  <button class="arrow left">&#8592;</button>
+  <button class="arrow right">&#8594;</button>
+</div>
+        </section>
+
+    
+
+   <section id="carta-digital" class="section pdf-monumental">
+<div class="menu-header">
+        <h2 class="titulo-reservas">NUESTRAS CARTAS</h2>
+        <p class="subtitulo-menu">SABORES QUE CUENTAN HISTORIAS</p>
+    </div>
+    <div class="carta-container">
+        <div class="menu-selector-container">
+            <button class="btn-menu active" onclick="cambiarMenu('https://drive.google.com/file/d/17oN8i6HYPOl1LLm3kP74_X9cAvmqS25M/preview', this)">
+                LA ARANDINA ARANDAS
+            </button>
+            <button class="btn-menu" onclick="cambiarMenu('https://drive.google.com/file/d/1pRjtFZCmFDp_f-osvmn0qkwuXyAZgp6n/preview', this)">
+                LA ARANDINA TEPA
+            </button>
+        </div>
+        <div class="pdf-wrapper reveal">
+            <iframe id="pdf-viewer" src="https://drive.google.com/file/d/17oN8i6HYPOl1LLm3kP74_X9cAvmqS25M/preview" frameborder="0"></iframe>
+        </div>
+    </div>
+</section>
+
+<section id="sedes" class="section">
+
+    <div class="menu-header">
+        <h2 class="titulo-reservas">DONDE ENCONTRARNOS</h2>
+        <p class="subtitulo-menu">AQUÍ ESTAMOS LISTOS PARA RECIBIRTE</p>
+    </div>
+
+    <div class="maps-container maps-dual">
+
+        <div class="loc reveal">
+                <div class="map-wrap"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3732.1763400792374!2d-102.35916398996086!3d20.703062698807127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x84294b0cc21720b1%3A0x59129ffa2c915a62!2sLA%20ARANDINA%20ARANDAS!5e0!3m2!1ses!2smx!4v1770667459600!5m2!1ses!2smx" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
+            <br>    
+            <h3>ARANDAS</h3>
+                <p>Ramón Corona 427, Centro</p>
+            </div>
+
+        <div class="loc reveal">
+                <div class="map-wrap"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3729.338645753668!2d-102.78490648995769!3d20.818027294904496!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842927ac899943e1%3A0xa1b4e4e6dea1335a!2sLA%20ARANDINA%20TEPA!5e0!3m2!1ses!2smx!4v1770667544068!5m2!1ses!2smx" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe></div>
+               <br>  
+                <h3>TEPATITLÁN</h3>
+                <p>C. Bartolo Hernández 1134</p>
+            </div>
+
+
+    </div>
+
+</section>
+
+<section id="reservas" class="seccion-reservas">
+    <h2 class="titulo-reservas">LA BARRA YA TE ESPERA</h2>
+    <p class="subtitulo-reservas">Elige tu sede y vive la experiencia</p>
+
+
+    <div class="puertas-wrapper">
+        <a href="https://bit.ly/RESERVAARANDAS" class="puerta-container">
+            <div class="foto-fondo" style="background-image: url('images/fondoarandas.png');"></div>
+            <div class="info-puerta">
+                <h3>LA ARANDINA</h3>
+                <p>ARANDAS</p>
+            </div>
+            <div class="hoja-madera izq"></div>
+            <div class="hoja-madera der"></div>
+        </a>
+
+        <a href="https://bit.ly/RESERVATEPA" class="puerta-container">
+            <div class="foto-fondo" style="background-image: url('images/fondotepa.png');"></div>
+            <div class="info-puerta">
+                <h3>LA ARANDINA</h3>
+                <p>TEPA</p>
+            </div>
+            <div class="hoja-madera izq"></div>
+            <div class="hoja-madera der"></div>
+        </a>
+    </div>
+</section>
+
+<section class="liquid-glass-section">
+<section id="redes" class="liquid-glass-section">
+    <div class="glass-plate-ultra">
+        <header class="glass-header-main">
+              
+            <p class="glass-tagline">SÍGUENOS EN NUESTRAS REDES</p>
+            <div class="accent-divider"></div>
+            
+            <a href="https://www.instagram.com/laarandina.mx/?hl=es" target="_blank" class="glass-button-oval">
+                SÍGUENOS @laarandina.mx <span class="arrow">→</span>
+            </a>
+        </header>
+
+        <div class="liquid-grid-4x2">
+            <a class="glass-item"><img src="images/foto1.jpg"></a>
+            <a class="glass-item"><img src="images/foto2.jpg"></a>
+            <a class="glass-item"><img src="images/foto3.jpg"></a>
+            <a class="glass-item"><img src="images/foto4.jpg"></a>
+            <a class="glass-item"><img src="images/foto5.jpg"></a>
+            <a class="glass-item"><img src="images/foto6.jpg"></a>
+            <a class="glass-item"><img src="images/foto7.jpg"></a>
+            <a class="glass-item"><img src="images/foto8.jpg"></a>
+        </div>
+
+        <footer class="glass-footer-minimal">
+            <p class="hashtag">#BrindisEnLaArandina</p>
+            <div class="social-text"></div>
+        </footer>
+    </div>
+</section>
+
+<section class="contenedor-spotify">
+    <div class="menu-header">
+        <h2 class="titulo-reservas">ENTÓNATE</h2>
+        <p class="subtitulo-menu">ASÍ SE ESCUCHA LA CANTINA</p>
+    </div>
+    <iframe 
+        src="https://open.spotify.com/embed/playlist/77S6nMCcnbBQg4msvH3Tbm?utm_source=generator" 
+     width="100%" 
+    height="352" 
+    frameBorder="0" 
+    allowfullscreen="" 
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+    loading="lazy">
+</iframe>
+</section>
+
+</main> 
+
+<footer class="footer-custom">
+    <div class="social-icons">
+        <a href="https://www.instagram.com/laarandina.mx/?hl=es"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/laarandina.mx?locale=es_LA"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.tiktok.com/@laarandina.mx"><i class="fab fa-tiktok"></i></a>
+        <a href="https://open.spotify.com/playlist/77S6nMCcnbBQg4msvH3Tbm?si=b7bd2fa834144f73"><i class="fab fa-spotify"></i></a>
+        <a href="https://wa.me/3481195284"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=contacto@grupobramido.mx"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+
+    <div class="footer-slogan" style="font-family: 'JaneAust', cursive; font-size: 35px; color: #ebd5b3; margin: 20px 0;">
+        Una historia que se toma a tragos
+    </div>
+
+  <div id="footer-credits-unico">
+    <p>2026 TODOS LOS DERECHOS RESERVADOS</p>
+    <p class="marca">LA ARANDINA&reg;</p>
+</div>
+<br>
+  <img src="images/GB.SVG" alt="La Arandina" class="" width="250">
+ </footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<script src="script.js"></script>
+</body>
+</html>
